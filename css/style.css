@@ -6,10 +6,16 @@ body {
     "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
     sans-serif;
   min-height: 100vh;
+  background: linear-gradient(-52deg, #f9fafb, #d2d6db);
 }
 
 * {
   box-sizing: border-box;
+}
+
+.hero-container {
+  max-width: 1280px;
+  background: linear-gradient(-15deg, #f9fafb, #edf0f3);
 }
 
 .credits {
@@ -19,6 +25,10 @@ body {
   left: 24px;
   font-size: 11px;
   text-align: center;
+}
+
+.rounded-xm {
+  border-radius: 0.25rem;
 }
 
 .credits a {
